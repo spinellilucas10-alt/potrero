@@ -6,7 +6,7 @@ h1 { color: blue;
 .sub{ text-align: center; color:green;text-decoration: underline;}
 li {color: yellow;}
 
-img {width: 200px;height: auto;}
+img {width: 100px;height: auto;}
 header{display: flex;justify-content: space-between;
         align-items: center;flex-wrap: wrap;}
 .redes{width:100px;height: 100px}
